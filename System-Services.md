@@ -14,4 +14,10 @@ SPU Book Finder Use-Case Diagram
 <a href="https://imgur.com/gXcCnM7"><img src="https://i.imgur.com/gXcCnM7.png" title="source: imgur.com" /></a>
 
 # Use-Case Descriptions
-
+<a href="https://imgur.com/X0MT6ip"><img src="https://i.imgur.com/X0MT6ip.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/O78t2EO"><img src="https://i.imgur.com/O78t2EO.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/i4iAAP5"><img src="https://i.imgur.com/i4iAAP5.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/bKKeeOh"><img src="https://i.imgur.com/bKKeeOh.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/cXpoMr3"><img src="https://i.imgur.com/cXpoMr3.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/DuqR9xH"><img src="https://i.imgur.com/DuqR9xH.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/70DdzU4"><img src="https://i.imgur.com/70DdzU4.png" title="source: imgur.com" /></a>
