@@ -1,4 +1,3 @@
-# Nonfunctional Requirements
 The following section describes the nonfunctional requirements of SPU Book Finder. Nonfunctional requirements are described as the characteristics and attributes of a system as well as its boundaries and limitations. The operational requirements of the system will give the operating environment in which the system must operate. Performance requirements tend to describe the system’s reliability and response time. Security requirements describe the ability to protect the information system from intentional or unintentional data loss. Cultural and political requirements are requirements that are specific to the country in which the system functions. Process requirements or project constraints describes any constraints in the development process.
 
 # Operational Requirements
