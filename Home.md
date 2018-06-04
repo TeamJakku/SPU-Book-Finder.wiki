@@ -5,24 +5,22 @@ SPU Book Finder will be a web application to provide students at Seattle Pacific
 *** 
 In our wiki, there will be a complete Technical Documentation of our SPU Book Finder web application. Below are links to specific portions of our document:
 
-[[Executive Summary]]
+[[1 Executive Summary]]
 
-[[Team Information]]
+[[2 Team Information]]
 
-[[Project Description]]
+[[3 Project Description]]
 
-[[System Services]]
+[[4 System Services]]
 
-[[Nonfunctional Requirements]]
+[[5 Nonfunctional Requirements]]
 
-[[Development and Operating Environments]]
+[[6 Development and Operating Environments]]
 
-[[Data(Structural) Design]]
+[[7 Data(Structural) Design]]
 
-[[Behavioral Design]]
+[[8 Behavioral Design]]
 
-[[User Interface Design]]
+[[9 User Interface Design]]
 
-[[Development Plan]]
-
-
+[[10 Development Plan]]
