@@ -16,7 +16,7 @@ The following section describes the nonfunctional requirements of SPU Book Finde
 3. A user’s email and password must be encrypted for security
 4. Only system administrators can have access to the book database
 
-#Cultural and Political Requirements
+# Cultural and Political Requirements
 1. The system will only be available in English
 2. The system should be crowdsourced in the future (To ensure that the book database continues to be updated)
      - A minimum of three people will be required to validate any changes done to the database
