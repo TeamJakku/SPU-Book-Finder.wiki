@@ -23,4 +23,4 @@ In our wiki, there will be a complete Technical Documentation of our SPU Book Fi
 
 [[9 User Interface Design]]
 
-[[10 Development Plan]]
+[[Development Plan]]
