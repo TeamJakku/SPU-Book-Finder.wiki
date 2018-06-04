@@ -8,8 +8,10 @@ The section will describe the following for SPU Book Finder: its functional requ
 
 # Use-Case Diagram
 For reference, the table below will explain the symbols represented in the use-case diagram. 
+<a href="https://imgur.com/FjsMs4L"><img src="https://i.imgur.com/FjsMs4L.png" title="source: imgur.com" /></a>
 
 SPU Book Finder Use-Case Diagram
+<a href="https://imgur.com/gXcCnM7"><img src="https://i.imgur.com/gXcCnM7.png" title="source: imgur.com" /></a>
 
 # Use-Case Descriptions
 
