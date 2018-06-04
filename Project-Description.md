@@ -12,7 +12,7 @@ The following list includes the major requirements of SPU Book Finder:
 
 ### Context Diagram:
 Below there is a context diagram for SPU Book Finder. A context (free) diagram illustrates the entities the system will come in contact with and the basic relationships between them and the system. The diagram below shows two entities and the interaction they have with SPU Book Finder. The first entity, is our team, which will populate and manage the system. The second entity, are any outside users that interact with our system. In our case, it will only be authorized students at SPU. Students at SPU will be able to list books into the system and retrieve information out of the system. The information they will get back is any available used textbook relevant to the search.
-[[https://imgur.com/a/CXRqiUC]]
+<a href="https://imgur.com/bS7bqLA"><img src="https://i.imgur.com/bS7bqLA.png" title="source: imgur.com" /></a>
 
 # System Development Constraints
 The following list includes potential constraints and solutions that may arise in the SPU Book Finder’s operation, development and usage:
