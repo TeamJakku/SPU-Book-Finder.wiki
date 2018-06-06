@@ -33,5 +33,69 @@ setBookTitle(in BookTitle: String)
 getAuthorName() 
 setAuthor(in Author: String) 
 
+***
 
+### BOOK TABLE CLASS
+
+**Name:** Book Table
  
+**Visibility:** Public
+ 
+**Documentation:** This class is in charge of representing each book post. This class will be used to get and store information about the book posts.
+ 
+**Attributes:** BookID, ISBN, BookTitle, Author, Edition, Price, Description, condition, courseNum, username
+BookID: ID to identify books in the database
+ISBN: ISBN Number of the book.
+BookTitle: Title of the book.
+Author: Author or Authors of the book, this can be more than one.
+Edition: Edition of the book
+Price: Price of the book
+Description: Description of book
+Condition: Condition of book
+courseNum: Course number
+Username: User’s username
+
+**Operations:**
+getBookID(in ISBN: Int) 
+getISBN() 
+getBookTitle() 
+getAuthorName() 
+getEdition() 
+getPrice() 
+getDes() 
+getCondition() 
+getCourseNum() 
+getUserName() 
+setISBN(in ISBN: Int) 
+setBookTitle(in BookTitle: String) 
+setAuthor(in Author: String) 
+setEd(in Edition: String) 
+setPrice(in price: Float) 
+setDes(in des: String) 
+setCond(in cond: String) 
+setUser(in username: String) 
+
+***
+
+### USER CLASS
+
+**Name:** User
+ 
+**Visibility: ** Public
+ 
+**Documentation:** USER class will be used as a class to store user information such as the user’s username, email, and whether their account has been confirmed.
+ 
+**Attributes**: userID, username, email, active.
+userID: ID to identify users in the database
+username: username of the user
+email: user’s email
+Edition: Edition of the book
+active: Whether the user’s account has been confirmed
+
+**Operations:**
+searchBook(in BookTitle: String) 
+searchBook(in course: String) 
+getUserName() 
+getUserEmail() 
+getActive() 
+addPost(in title: String, ISBN: Int, author: String, price: float, description: String, cond: String) removePost(in bookId: int)
