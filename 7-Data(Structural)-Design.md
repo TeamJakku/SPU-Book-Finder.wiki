@@ -33,6 +33,7 @@ courseNum: The course number of the course using the book
 <a href="https://imgur.com/DP0Jup4"><img src="https://i.imgur.com/DP0Jup4.png" title="source: imgur.com" /></a>
   
 **Operations:**
+
 getBookID(in ISBN: Int)
  
 getISBN() 
@@ -63,36 +64,70 @@ setAuthor(in Author: String)
 **Documentation:** This class is in charge of representing each book post. This class will be used to get and store information about the book posts.
  
 **Attributes:** BookID, ISBN, BookTitle, Author, Edition, Price, Description, condition, courseNum, username
+
 BookID: ID to identify books in the database
+
 ISBN: ISBN Number of the book.
+
 BookTitle: Title of the book.
+
 Author: Author or Authors of the book, this can be more than one.
+
 Edition: Edition of the book
+
 Price: Price of the book
+
 Description: Description of book
+
 Condition: Condition of book
+
 courseNum: Course number
+
 Username: User’s username
 
+<a href="https://imgur.com/dnK2EyY"><img src="https://i.imgur.com/dnK2EyY.png" title="source: imgur.com" /></a>
+
 **Operations:**
+
 getBookID(in ISBN: Int) 
+
 getISBN() 
+
 getBookTitle() 
+
 getAuthorName() 
+
 getEdition() 
+
 getPrice() 
+
 getDes() 
+
 getCondition() 
+
 getCourseNum() 
+
 getUserName() 
+
 setISBN(in ISBN: Int) 
+
 setBookTitle(in BookTitle: String) 
+
 setAuthor(in Author: String) 
+
 setEd(in Edition: String) 
+
 setPrice(in price: Float) 
+
 setDes(in des: String) 
+
 setCond(in cond: String) 
+
 setUser(in username: String) 
+
+<a href="https://imgur.com/2cCi9FN"><img src="https://i.imgur.com/2cCi9FN.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/mZWZ6Oq"><img src="https://i.imgur.com/mZWZ6Oq.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/aXaxfjo"><img src="https://i.imgur.com/aXaxfjo.png" title="source: imgur.com" /></a>
 
 ***
 
