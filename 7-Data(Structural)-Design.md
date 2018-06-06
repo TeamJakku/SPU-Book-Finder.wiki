@@ -17,21 +17,38 @@ A class diagram is shown to expose the details of SPU Book Finder system. A clas
 **Documentation:** This class is in charge of representing each required book in the system. This class will be used for identifying which book posts correspond to the required books. 
  
 **Attributes:** BookID, ISBNNum, BookTitle, Edition, Author, courseNum.
+
 BookID: ID to identify books in the database
+
 ISBNNum: ISBN Number of the book.
+
 BookTitle: Title of the book.
-Edition: Edition of the book
+
+Edition: Edition of the book.
+
 Author: Author or Authors of the book, this can be more than one.
+
 courseNum: The course number of the course using the book
+
+<a href="https://imgur.com/DP0Jup4"><img src="https://i.imgur.com/DP0Jup4.png" title="source: imgur.com" /></a>
   
 **Operations:**
-getBookID(in ISBN: Int) 
+getBookID(in ISBN: Int)
+ 
 getISBN() 
+
 setISBN(in ISBN: Int)
+
 getBookTitle() 
+
 setBookTitle(in BookTitle: String) 
+
 getAuthorName() 
+
 setAuthor(in Author: String) 
+
+<a href="https://imgur.com/wcRNe1Y"><img src="https://i.imgur.com/wcRNe1Y.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/Cpn35Vy"><img src="https://i.imgur.com/Cpn35Vy.png" title="source: imgur.com" /></a>
 
 ***
 
