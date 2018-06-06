@@ -142,19 +142,37 @@ setUser(in username: String)
 **Documentation:** USER class will be used as a class to store user information such as the user’s username, email, and whether their account has been confirmed.
  
 **Attributes**: userID, username, email, active.
+
 userID: ID to identify users in the database
+
 username: username of the user
+
 email: user’s email
+
 Edition: Edition of the book
+
 active: Whether the user’s account has been confirmed
 
+<a href="https://imgur.com/ZgnNN1Z"><img src="https://i.imgur.com/ZgnNN1Z.png" title="source: imgur.com" /></a>
+
 **Operations:**
+
 searchBook(in BookTitle: String) 
+
 searchBook(in course: String) 
+
 getUserName() 
+
 getUserEmail() 
+
 getActive() 
-addPost(in title: String, ISBN: Int, author: String, price: float, description: String, cond: String) removePost(in bookId: int)
+
+addPost(in title: String, ISBN: Int, author: String, price: float, description: String, cond: String) 
+
+removePost(in bookId: int)
+
+<a href="https://imgur.com/N0iwrd0"><img src="https://i.imgur.com/N0iwrd0.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/K8gUqNV"><img src="https://i.imgur.com/K8gUqNV.png" title="source: imgur.com" /></a>
 
 ***
 
