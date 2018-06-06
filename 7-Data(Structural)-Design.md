@@ -81,7 +81,7 @@ setUser(in username: String)
 
 **Name:** User
  
-**Visibility: ** Public
+**Visibility:** Public
  
 **Documentation:** USER class will be used as a class to store user information such as the user’s username, email, and whether their account has been confirmed.
  
@@ -99,3 +99,25 @@ getUserName()
 getUserEmail() 
 getActive() 
 addPost(in title: String, ISBN: Int, author: String, price: float, description: String, cond: String) removePost(in bookId: int)
+
+***
+
+### COURSE CLASS
+
+**Name:** Course
+ 
+**Visibility:** Public
+ 
+**Documentation:** Course class will  allow us to store all the information for each class. This is so that we can display the books that are needed for a certain course. We also need the course name, course number and section number of the class so that we can help our users identify each class.
+ 
+**Attributes:**
+CourseID: Identifies the course
+CourseTitle: Title of the course
+Section: Course section
+BookID: Identifies book
+
+**Operations:**
+getCourseID() 
+getCourseTitle() 
+set CourseTitlein courseName: String) 
+setSection(in section: String)
