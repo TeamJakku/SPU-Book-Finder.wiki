@@ -187,13 +187,25 @@ removePost(in bookId: int)
 **Documentation:** Course class will  allow us to store all the information for each class. This is so that we can display the books that are needed for a certain course. We also need the course name, course number and section number of the class so that we can help our users identify each class.
  
 **Attributes:**
+
 CourseID: Identifies the course
+
 CourseTitle: Title of the course
+
 Section: Course section
+
 BookID: Identifies book
 
+<a href="https://imgur.com/xCG7NLz"><img src="https://i.imgur.com/xCG7NLz.png" title="source: imgur.com" /></a>
+
 **Operations:**
+
 getCourseID() 
+
 getCourseTitle() 
+
 set CourseTitlein courseName: String) 
+
 setSection(in section: String)
+
+<a href="https://imgur.com/kCzHAi3"><img src="https://i.imgur.com/kCzHAi3.png" title="source: imgur.com" /></a>
