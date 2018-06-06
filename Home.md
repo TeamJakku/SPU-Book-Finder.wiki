@@ -24,3 +24,5 @@ In our wiki, there will be a complete Technical Documentation of our SPU Book Fi
 [[9 User Interface Design]]
 
 [[Development Plan]]
+
+[[https://github.com/TeamJakku/SPU-Book-Finder/blob/f8dd7f59b8d04bbe9351d215a4c3af4b4d15f194/Team_Jakku-Final_Document.pdf]]
