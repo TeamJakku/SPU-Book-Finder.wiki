@@ -37,6 +37,8 @@ setAuthor(in Author: String)
 
 ### BOOK TABLE CLASS
 
+<a href="https://imgur.com/lhBrJxG"><img src="https://i.imgur.com/lhBrJxG.png" title="source: imgur.com" /></a>
+
 **Name:** Book Table
  
 **Visibility:** Public
@@ -79,6 +81,8 @@ setUser(in username: String)
 
 ### USER CLASS
 
+<a href="https://imgur.com/yi2B7D7"><img src="https://i.imgur.com/yi2B7D7.png" title="source: imgur.com" /></a>
+
 **Name:** User
  
 **Visibility:** Public
@@ -103,6 +107,8 @@ addPost(in title: String, ISBN: Int, author: String, price: float, description: 
 ***
 
 ### COURSE CLASS
+
+<a href="https://imgur.com/agD3QV6"><img src="https://i.imgur.com/agD3QV6.png" title="source: imgur.com" /></a>
 
 **Name:** Course
  
